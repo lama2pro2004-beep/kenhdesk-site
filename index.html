@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-lang-mode="both" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KênhDesk — Desktop Multi-Account TikTok Workspace | Không gian quản lý đa tài khoản TikTok</title>
+  <meta name="description" content="KênhDesk 2.1 is a local Windows desktop web application for personal creators to organize 10–50 authorized TikTok accounts using official TikTok Login Kit OAuth 2.0 (PKCE) and Display API v2." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="./assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="./index.html">
+        <img class="brand-mark" src="./assets/favicon.svg" alt="KênhDesk Logo" />
+        <span class="brand-text">
+          <span class="brand-name">KênhDesk</span>
+          <span class="brand-sub">Desktop · v2.1</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="./index.html" aria-current="page">
+          <span class="lang-en">Overview</span><span class="inline-sep">/</span><span class="lang-vi">Tổng quan</span>
+        </a>
+        <a href="./terms.html">
+          <span class="lang-en">Terms of Service</span><span class="inline-sep">/</span><span class="lang-vi">Điều khoản dịch vụ</span>
+        </a>
+        <a href="./privacy.html">
+          <span class="lang-en">Privacy Policy</span><span class="inline-sep">/</span><span class="lang-vi">Chính sách bảo mật</span>
+        </a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Display">
+          <button type="button" class="lang-btn" data-set-lang="both" aria-pressed="true">EN + VI</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
+          <button type="button" class="lang-btn" data-set-lang="vi" aria-pressed="false">Tiếng Việt</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">🌙 Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="badge-row">
+            <span class="badge">
+              <span class="lang-en">Windows Local Desktop App (127.0.0.1:3001)</span>
+              <span class="inline-sep">·</span>
+              <span class="lang-vi">Ứng dụng Desktop cục bộ trên Windows</span>
+            </span>
+            <span class="badge badge-neutral">Login Kit OAuth 2.0 PKCE + Display API v2</span>
+            <span class="badge badge-neutral">AES-256-GCM Local Encryption</span>
+          </div>
+
+          <h1>
+            <span class="lang-en">Personal Workspace to Manage 10–50 Authorized TikTok Accounts</span>
+            <span class="lang-vi" style="display:block;font-size:0.74em;font-weight:700;">Không gian làm việc cá nhân quản lý 10–50 tài khoản TikTok được ủy quyền</span>
+          </h1>
+
+          <div class="hero-lead">
+            <p class="lang-en">
+              <strong>KênhDesk 2.1</strong> runs locally on your Windows PC and connects strictly through official <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong> and <strong>Display API v2</strong> to synchronize authorized account profiles, follower statistics, and public video metrics into your private local SQLite workspace — without collecting passwords, browser cookies, or using unofficial automation.
+            </p>
+            <p class="lang-vi">
+              <strong>KênhDesk 2.1</strong> vận hành trực tiếp trên máy tính Windows cá nhân và chỉ kết nối thông qua <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong> cùng <strong>Display API v2</strong> chính thức để đồng bộ hồ sơ kênh, thống kê follower và chỉ số video công khai vào cơ sở dữ liệu SQLite cục bộ — tuyệt đối không thu thập mật khẩu, không lưu cookie trình duyệt và không tự động hóa trái chính sách.
+            </p>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn-primary" href="./privacy.html">
+              <span class="lang-en">Read Privacy Policy</span>
+              <span class="inline-sep">·</span>
+              <span class="lang-vi">Chính sách bảo mật</span>
+            </a>
+            <a class="btn-secondary" href="./terms.html">
+              <span class="lang-en">Read Terms of Service</span>
+              <span class="inline-sep">·</span>
+              <span class="lang-vi">Điều khoản dịch vụ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span class="lang-en">Core Capabilities</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">Tính năng trọng tâm</span>
+          </h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">01 · Official OAuth 2.0 PKCE</span>
+            <h3>
+              <span class="lang-en">Multi-Account Official Sync</span>
+              <span class="inline-sep">/</span>
+              <span class="lang-vi">Đồng bộ đa kênh chính thức</span>
+            </h3>
+            <p class="lang-en">Authorize each creator account individually via TikTok's official OAuth screen using Desktop PKCE (hex SHA-256) and local loopback callback. Supports up to 10 Target Users in Sandbox mode.</p>
+            <p class="lang-vi">Ủy quyền riêng từng tài khoản qua màn hình OAuth chính thức của TikTok theo chuẩn Desktop PKCE (hex SHA-256) và callback cục bộ. Hỗ trợ tối đa 10 Target Users trong Sandbox.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">02 · Display API v2 Analytics</span>
+            <h3>
+              <span class="lang-en">Growth &amp; Public Video Metrics</span>
+              <span class="inline-sep">/</span>
+              <span class="lang-vi">Thống kê tăng trưởng &amp; Video</span>
+            </h3>
+            <p class="lang-en">Track cumulative followers, following count, likes, and public video counts alongside period deltas. API snapshots stay cleanly separated from manual entries.</p>
+            <p class="lang-vi">Theo dõi follower, đang follow, lượt thích và video công khai kèm biến động theo kỳ. Dữ liệu đồng bộ API được tách bạch, không ghi đè bản ghi nhập thủ công.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">03 · Content Organization</span>
+            <h3>
+              <span class="lang-en">Local Video Vault &amp; Calendar</span>
+              <span class="inline-sep">/</span>
+              <span class="lang-vi">Kho video &amp; Lịch đăng thủ công</span>
+            </h3>
+            <p class="lang-en">Organize local draft videos, captions, hashtags, and daily/weekly/monthly schedules on your PC, with a guided manual checklist to publish directly in TikTok Studio.</p>
+            <p class="lang-vi">Lưu trữ video nháp, caption, hashtag và lịch đăng theo ngày/tuần/tháng trên máy cá nhân, đi kèm quy trình hướng dẫn tự đăng thủ công qua TikTok Studio.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">04 · Optional Opt-In AI</span>
+            <h3>
+              <span class="lang-en">Drafting Studio (BYO Key)</span>
+              <span class="inline-sep">/</span>
+              <span class="lang-vi">Trợ lý soạn nội dung (Khóa riêng)</span>
+            </h3>
+            <p class="lang-en">Generate caption, hashtag, and script drafts via offline templates or optional user-supplied Google Gemini / OpenAI API keys with explicit per-request consent.</p>
+            <p class="lang-vi">Soạn gợi ý caption, hashtag và kịch bản bằng mẫu nội bộ hoặc tùy chọn dùng khóa Gemini/OpenAI cá nhân khi người dùng đồng ý gửi chủ đề.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">05 · Local Operations Ledger</span>
+            <h3>
+              <span class="lang-en">Comments &amp; Shop Ledger</span>
+              <span class="inline-sep">/</span>
+              <span class="lang-vi">Sổ theo dõi Bình luận &amp; Shop</span>
+            </h3>
+            <p class="lang-en">Manual internal tracking for comment follow-ups, product SKUs, stock alerts, and order notes — completely independent of restricted TikTok Shop or Business APIs.</p>
+            <p class="lang-vi">Sổ theo dõi nội bộ cho đầu việc bình luận, SKU sản phẩm, cảnh báo tồn kho và đơn hàng — độc lập hoàn toàn với các API Shop/Business đang khóa.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">06 · Data Portability</span>
+            <h3>
+              <span class="lang-en">Local Backups &amp; CSV Export</span>
+              <span class="inline-sep">/</span>
+              <span class="lang-vi">Sao lưu cục bộ &amp; Xuất CSV</span>
+            </h3>
+            <p class="lang-en">Export UTF-8 CSV reports, download JSON/SQLite snapshots, and separate Demo mode from Production data. Master encryption keys are never included in normal backups.</p>
+            <p class="lang-vi">Xuất báo cáo CSV UTF-8, sao lưu JSON/SQLite và tách biệt hoàn toàn chế độ Demo với dữ liệu thật. Khóa mã hóa master luôn được bảo vệ tách riêng.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span class="lang-en">Official TikTok API Scope &amp; Endpoints</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">Phạm vi quyền &amp; Endpoint TikTok chính thức</span>
+          </h2>
+          <p class="lang-en">KênhDesk only requests read-only Login Kit and Display API v2 permissions strictly needed for profile, statistics, and public video synchronization.</p>
+          <p class="lang-vi">KênhDesk chỉ yêu cầu các quyền đọc tối thiểu của Login Kit và Display API v2 phục vụ đồng bộ hồ sơ, thống kê và danh sách video công khai.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Scope / Endpoint</th>
+                <th>
+                  <span class="lang-en">Data Accessed</span>
+                  <span class="inline-sep">/</span>
+                  <span class="lang-vi">Dữ liệu truy cập</span>
+                </th>
+                <th>
+                  <span class="lang-en">Purpose in KênhDesk</span>
+                  <span class="inline-sep">/</span>
+                  <span class="lang-vi">Mục đích sử dụng</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>user.info.basic</code><br /><code>GET /v2/user/info/</code></td>
+                <td>
+                  <span class="lang-en">Display name, avatar URL, TikTok <code>open_id</code> / <code>union_id</code>.</span>
+                  <span class="lang-vi">Tên hiển thị, ảnh đại diện, <code>open_id</code> / <code>union_id</code>.</span>
+                </td>
+                <td>
+                  <span class="lang-en">Identify authorized accounts locally without storing passwords or cookies.</span>
+                  <span class="lang-vi">Định danh tài khoản đã cấp quyền tại máy cá nhân mà không cần mật khẩu hay cookie.</span>
+                </td>
+              </tr>
+              <tr>
+                <td><code>user.info.profile</code><br /><code>GET /v2/user/info/</code></td>
+                <td>
+                  <span class="lang-en">Username handle, bio description, verified badge, profile deep link.</span>
+                  <span class="lang-vi">Username, tiểu sử, dấu tích xác minh, liên kết hồ sơ công khai.</span>
+                </td>
+                <td>
+                  <span class="lang-en">Display accurate channel cards and open official TikTok profiles.</span>
+                  <span class="lang-vi">Hiển thị thẻ thông tin kênh chính xác và mở nhanh trang hồ sơ TikTok.</span>
+                </td>
+              </tr>
+              <tr>
+                <td><code>user.info.stats</code><br /><code>GET /v2/user/info/</code></td>
+                <td>
+                  <span class="lang-en">Follower count, following count, total likes, total public video count.</span>
+                  <span class="lang-vi">Số follower, đang follow, tổng lượt thích, tổng video công khai.</span>
+                </td>
+                <td>
+                  <span class="lang-en">Record daily cumulative snapshots and period-over-period growth charts.</span>
+                  <span class="lang-vi">Ghi nhận snapshot tích lũy theo ngày và vẽ biểu đồ tăng trưởng.</span>
+                </td>
+              </tr>
+              <tr>
+                <td><code>video.list</code><br /><code>POST /v2/video/list/</code><br /><code>POST /v2/video/query/</code></td>
+                <td>
+                  <span class="lang-en">Public video IDs, titles/descriptions, cover images, share links, and public engagement counters (views, likes, comments, shares).</span>
+                  <span class="lang-vi">ID video công khai, mô tả/caption, ảnh bìa, liên kết chia sẻ và lượt view, like, bình luận, chia sẻ.</span>
+                </td>
+                <td>
+                  <span class="lang-en">Show synced public videos and per-video performance inside the local dashboard.</span>
+                  <span class="lang-vi">Hiển thị danh sách video công khai và hiệu suất từng video trong bảng điều khiển cục bộ.</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="callout callout-warn">
+          <strong>
+            <span class="lang-en">Policy Compliance &amp; Non-Affiliation Notice:</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">Cam kết tuân thủ chính sách &amp; Tuyên bố độc lập:</span>
+          </strong>
+          <p class="lang-en" style="margin:6px 0 0;">
+            KênhDesk does <strong>not</strong> perform automated posting, automated liking/following, comment bots, or web scraping. Restricted endpoints (Content Posting Direct Post, Business Account Management, and TikTok Shop Partner API) are server-locked (HTTP 403) unless explicitly authorized. KênhDesk is an independent desktop software tool and is not affiliated with, sponsored by, or endorsed by TikTok or ByteDance Ltd.
+          </p>
+          <p class="lang-vi" style="margin:6px 0 0;">
+            KênhDesk <strong>không</strong> thực hiện đăng video tự động, tự động like/follow, spam bình luận hay thu thập dữ liệu trái phép (scraping). Các API chưa được cấp phép (Direct Post, Business Comment/Post, TikTok Shop) được khóa cứng phía máy chủ (HTTP 403). KênhDesk là phần mềm độc lập và không liên kết, không đại diện hay được TikTok / ByteDance Ltd. bảo chứng.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>KênhDesk Desktop · v2.1</strong>
+        <p style="margin:4px 0 0;">
+          <span class="lang-en">Local-first Windows workspace for authorized TikTok creator analytics.</span>
+          <span class="inline-sep">·</span>
+          <span class="lang-vi">Ứng dụng Windows chạy cục bộ cho thống kê kênh TikTok được ủy quyền.</span>
+        </p>
+        <p style="margin:4px 0 0;">
+          <span class="lang-en">No tracking cookies on this documentation site.</span>
+          <span class="inline-sep">·</span>
+          <span class="lang-vi">Trang giới thiệu tĩnh này không sử dụng cookie theo dõi.</span>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html"><span class="lang-en">Home</span><span class="inline-sep">/</span><span class="lang-vi">Trang chủ</span></a>
+        <a href="./terms.html"><span class="lang-en">Terms of Service</span><span class="inline-sep">/</span><span class="lang-vi">Điều khoản dịch vụ</span></a>
+        <a href="./privacy.html"><span class="lang-en">Privacy Policy</span><span class="inline-sep">/</span><span class="lang-vi">Chính sách bảo mật</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

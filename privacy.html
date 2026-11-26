@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-lang-mode="both" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — KênhDesk | Chính sách bảo mật</title>
+  <meta name="description" content="Privacy Policy for KênhDesk Desktop v2.1 explaining local-first storage, AES-256-GCM token encryption, official TikTok Display API v2 scopes, and token revocation." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="./assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="./index.html">
+        <img class="brand-mark" src="./assets/favicon.svg" alt="KênhDesk Logo" />
+        <span class="brand-text">
+          <span class="brand-name">KênhDesk</span>
+          <span class="brand-sub">Desktop · v2.1</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="./index.html">
+          <span class="lang-en">Overview</span><span class="inline-sep">/</span><span class="lang-vi">Tổng quan</span>
+        </a>
+        <a href="./terms.html">
+          <span class="lang-en">Terms of Service</span><span class="inline-sep">/</span><span class="lang-vi">Điều khoản dịch vụ</span>
+        </a>
+        <a href="./privacy.html" aria-current="page">
+          <span class="lang-en">Privacy Policy</span><span class="inline-sep">/</span><span class="lang-vi">Chính sách bảo mật</span>
+        </a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language Display">
+          <button type="button" class="lang-btn" data-set-lang="both" aria-pressed="true">EN + VI</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
+          <button type="button" class="lang-btn" data-set-lang="vi" aria-pressed="false">Tiếng Việt</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">🌙 Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-wrapper">
+    <div class="container">
+      <article class="legal-card">
+        <div class="badge-row">
+          <span class="badge">Privacy Policy · Chính sách bảo mật</span>
+          <span class="badge badge-neutral">Local-First · Zero Cloud Harvesting</span>
+        </div>
+
+        <h1>
+          <span class="lang-en">Privacy Policy</span>
+          <span class="inline-sep">/</span>
+          <span class="lang-vi">Chính sách bảo mật</span>
+        </h1>
+
+        <div class="legal-meta">
+          <span><strong>Effective Date / Ngày hiệu lực:</strong> November 27, 2026 (27/11/2026)</span>
+          <span><strong>Architecture / Kiến trúc:</strong> Local Windows Application (<code>127.0.0.1:3001</code>)</span>
+        </div>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">1. Local-First Privacy Commitment</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">1. Cam kết quyền riêng tư &amp; Xử lý cục bộ</span>
+          </h2>
+          <p class="lang-en"><strong>KênhDesk</strong> is engineered as a local-first Windows desktop application. We do <strong>not</strong> operate a central cloud server that collects, aggregates, profiles, rents, or sells your TikTok data. All synchronized data stays directly inside your local SQLite database on your own computer. Additionally, this public documentation website uses <strong>no</strong> analytics trackers or advertising cookies.</p>
+          <p class="lang-vi"><strong>KênhDesk</strong> được thiết kế theo mô hình chạy hoàn toàn cục bộ trên máy tính Windows của bạn. Chúng tôi <strong>không</strong> vận hành máy chủ đám mây để thu thập, tổng hợp, bán hoặc chia sẻ dữ liệu TikTok của bạn. Toàn bộ dữ liệu đồng bộ chỉ lưu trực tiếp trong cơ sở dữ liệu SQLite tại máy người dùng. Trang giới thiệu công khai này cũng <strong>không</strong> sử dụng cookie theo dõi hay công cụ quảng cáo.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">2. Data Accessed via Official TikTok APIs</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">2. Dữ liệu được truy cập qua TikTok Official APIs</span>
+          </h2>
+          <p class="lang-en">Only after you explicitly authorize an account via <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong>, KênhDesk queries the official <strong>Display API v2</strong> endpoints for the scopes you enabled:</p>
+          <p class="lang-vi">Chỉ sau khi bạn tự cấp quyền cho từng kênh qua <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong>, KênhDesk mới truy vấn các endpoint <strong>Display API v2</strong> chính thức theo đúng phạm vi quyền bạn đã chọn:</p>
+
+          <div class="table-wrap" style="margin-top:14px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>TikTok Scope</th>
+                  <th>
+                    <span class="lang-en">Exact Fields Processed Locally</span>
+                    <span class="inline-sep">/</span>
+                    <span class="lang-vi">Trường dữ liệu xử lý cục bộ</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>user.info.basic</code></td>
+                  <td>
+                    <span class="lang-en">TikTok <code>open_id</code>, <code>union_id</code>, display name, and avatar image URL.</span>
+                    <span class="lang-vi"><code>open_id</code>, <code>union_id</code>, tên hiển thị và đường dẫn ảnh đại diện.</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td><code>user.info.profile</code></td>
+                  <td>
+                    <span class="lang-en">Public <code>username</code> handle, bio text, verified status, and public profile deep link.</span>
+                    <span class="lang-vi"><code>@username</code> công khai, tiểu sử (bio), trạng thái xác minh và liên kết hồ sơ công khai.</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td><code>user.info.stats</code></td>
+                  <td>
+                    <span class="lang-en">Follower count, following count, total likes count, and total public video count.</span>
+                    <span class="lang-vi">Số lượng follower, đang follow, tổng lượt thích và tổng số video công khai.</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td><code>video.list</code></td>
+                  <td>
+                    <span class="lang-en">Public video IDs, titles/descriptions, cover image URLs, share URLs, creation timestamps, duration, and public counts (views, likes, comments, shares).</span>
+                    <span class="lang-vi">ID video công khai, tiêu đề/caption, ảnh bìa, liên kết chia sẻ, thời gian tạo, thời lượng và bộ đếm view/like/bình luận/chia sẻ.</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">3. Data We Never Collect</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">3. Dữ liệu tuyệt đối không thu thập</span>
+          </h2>
+          <ul class="lang-en">
+            <li>TikTok account passwords, login credentials, SMS/2FA codes, or browser session cookies.</li>
+            <li>Private messages (DMs), private/unpublished TikTok drafts, follower identity lists, or commenter personal identities.</li>
+            <li>Data from TikTok accounts that were not explicitly authorized via OAuth 2.0.</li>
+          </ul>
+          <ul class="lang-vi">
+            <li>Mật khẩu tài khoản TikTok, thông tin đăng nhập, mã OTP/2FA hoặc cookie phiên trình duyệt.</li>
+            <li>Tin nhắn riêng tư, video nháp riêng tư trên TikTok, danh sách danh tính follower hoặc thông tin cá nhân người bình luận.</li>
+            <li>Dữ liệu từ các tài khoản TikTok chưa được chủ tài khoản cấp quyền qua OAuth 2.0.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">4. How Synchronized Data Is Used</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">4. Mục đích sử dụng dữ liệu đồng bộ</span>
+          </h2>
+          <p class="lang-en">All retrieved TikTok data is used exclusively on your local PC to render your multi-account dashboard, calculate daily cumulative and period-delta growth charts, display synced public video performance tables, and generate user-initiated CSV/backup exports.</p>
+          <p class="lang-vi">Toàn bộ dữ liệu lấy từ TikTok chỉ được dùng trên máy tính của bạn để hiển thị bảng quản trị đa kênh, tính biểu đồ tăng trưởng tích lũy và phát sinh kỳ, hiển thị hiệu suất video công khai đã đồng bộ và xuất file CSV/sao lưu khi bạn yêu cầu.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">5. Storage Location &amp; Encryption Standards</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">5. Nơi lưu trữ &amp; Chuẩn mã hóa bảo mật</span>
+          </h2>
+          <ul class="lang-en">
+            <li><strong>Local Database:</strong> Account metadata, snapshots, and synced public videos are stored in your local SQLite database (<code>data/kenhdesk.db</code> for production, separated from <code>demo-data/</code>).</li>
+            <li><strong>AES-256-GCM Secret Encryption:</strong> Sensitive credentials — including your TikTok <code>Client Secret</code>, OAuth <code>Access Token</code>, OAuth <code>Refresh Token</code>, and optional AI API keys — are encrypted at rest with <strong>AES-256-GCM</strong> using a locally generated master key (<code>data/.master.key</code>).</li>
+            <li><strong>Backup Hygiene:</strong> Encrypted tokens and <code>.master.key</code> are excluded from standard JSON exports and regular backup scripts, and secrets are masked or omitted from internal UI/API responses.</li>
+          </ul>
+          <ul class="lang-vi">
+            <li><strong>Cơ sở dữ liệu cục bộ:</strong> Thông tin kênh, snapshot thống kê và video công khai được lưu tại file SQLite trên máy bạn (<code>data/kenhdesk.db</code> cho dữ liệu thật, tách biệt hoàn toàn với <code>demo-data/</code>).</li>
+            <li><strong>Mã hóa AES-256-GCM:</strong> Toàn bộ khóa nhạy cảm — gồm TikTok <code>Client Secret</code>, OAuth <code>Access Token</code>, <code>Refresh Token</code> và API key AI tùy chọn — được mã hóa tại chỗ bằng chuẩn <strong>AES-256-GCM</strong> thông qua khóa riêng cục bộ (<code>data/.master.key</code>).</li>
+            <li><strong>An toàn sao lưu:</strong> Token mã hóa và file <code>.master.key</code> không bao giờ xuất hiện trong bản sao lưu JSON thông thường hay bị trả nguyên văn qua API giao diện.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">6. Third-Party Sharing &amp; Optional AI Features</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">6. Chia sẻ bên thứ ba &amp; Trợ lý AI tùy chọn</span>
+          </h2>
+          <p class="lang-en">KênhDesk never sells, rents, or shares your TikTok API data with any third party. Network requests from the sync engine go directly from your machine to official TikTok API endpoints (<code>open.tiktokapis.com</code> and <code>www.tiktok.com</code>). If you voluntarily enable the optional AI Studio and supply your own Google Gemini or OpenAI API key, only the prompt topic you manually type and explicitly consent to send per request is transmitted to that provider — TikTok OAuth tokens and secrets are never sent to AI providers.</p>
+          <p class="lang-vi">KênhDesk không bao giờ bán, cho thuê hay chia sẻ dữ liệu TikTok API với bên thứ ba. Mọi kết nối đồng bộ đều đi trực tiếp từ máy bạn tới máy chủ chính thức của TikTok (<code>open.tiktokapis.com</code> và <code>www.tiktok.com</code>). Nếu bạn tự nguyện dùng Trợ lý AI bằng khóa Gemini hoặc OpenAI cá nhân, chỉ phần chủ đề do bạn tự nhập và tích đồng ý gửi cho từng yêu cầu mới được chuyển tới nhà cung cấp AI đó — tuyệt đối không gửi token hay bí mật TikTok.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">7. Data Retention, Token Revocation &amp; Deletion</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">7. Thời gian lưu giữ, Thu hồi quyền &amp; Xóa dữ liệu</span>
+          </h2>
+          <ul class="lang-en">
+            <li>Data remains on your Windows PC solely under your control until you delete it.</li>
+            <li>Clicking <strong>Disconnect TikTok</strong> inside KênhDesk invokes TikTok's official revocation endpoint (<code>POST https://open.tiktokapis.com/v2/oauth/revoke/</code>) and immediately deletes stored OAuth tokens from your local database.</li>
+            <li>You may also revoke KênhDesk's access at any time from your TikTok app settings (<em>Settings and privacy → Security and permissions → Manage app permissions</em>) or delete your local database files directly.</li>
+          </ul>
+          <ul class="lang-vi">
+            <li>Dữ liệu được lưu cục bộ hoàn toàn do bạn kiểm soát cho tới khi bạn chủ động xóa.</li>
+            <li>Khi bấm <strong>Ngắt kết nối TikTok</strong> trong KênhDesk, ứng dụng sẽ gọi endpoint thu hồi quyền chính thức của TikTok (<code>POST https://open.tiktokapis.com/v2/oauth/revoke/</code>) và xóa ngay OAuth token khỏi cơ sở dữ liệu cục bộ.</li>
+            <li>Bạn cũng có thể thu hồi quyền bất kỳ lúc nào trong ứng dụng TikTok (<em>Cài đặt và quyền riêng tư → Bảo mật và quyền → Quản lý quyền ứng dụng</em>) hoặc xóa trực tiếp tệp dữ liệu trên máy.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>
+            <span class="lang-en">8. Children's Privacy, Updates &amp; Contact</span>
+            <span class="inline-sep">/</span>
+            <span class="lang-vi">8. Quyền riêng tư trẻ em, Cập nhật &amp; Liên hệ</span>
+          </h2>
+          <p class="lang-en">KênhDesk is intended solely for creators and operators who meet TikTok's minimum age and eligibility requirements. We may revise this Privacy Policy to reflect software upgrades or TikTok Developer Policy changes, updating the Effective Date above. For privacy questions or data inquiries, please contact the maintainer via the public repository page (<code>kenhdesk-site</code> on GitHub Issues).</p>
+          <p class="lang-vi">KênhDesk chỉ dành cho người dùng đáp ứng độ tuổi và điều kiện sử dụng hợp lệ của TikTok. Chính sách bảo mật có thể được cập nhật theo phiên bản phần mềm hoặc thay đổi chính sách từ TikTok Developer và sẽ cập nhật Ngày hiệu lực ở đầu trang. Mọi câu hỏi về quyền riêng tư vui lòng liên hệ qua mục Issues của repository công khai <code>kenhdesk-site</code>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>KênhDesk Desktop · v2.1</strong>
+        <p style="margin:4px 0 0;">
+          <span class="lang-en">Local-first privacy · AES-256-GCM encrypted credentials · No password or cookie storage.</span>
+          <span class="inline-sep">·</span>
+          <span class="lang-vi">Lưu trữ cục bộ · Mã hóa AES-256-GCM · Không lưu mật khẩu hay cookie.</span>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html"><span class="lang-en">Overview</span><span class="inline-sep">/</span><span class="lang-vi">Tổng quan</span></a>
+        <a href="./terms.html"><span class="lang-en">Terms of Service</span><span class="inline-sep">/</span><span class="lang-vi">Điều khoản dịch vụ</span></a>
+        <a href="./privacy.html"><span class="lang-en">Privacy Policy</span><span class="inline-sep">/</span><span class="lang-vi">Chính sách bảo mật</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
