@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — KênhDesk | Chính sách bảo mật</title>
-  <meta name="description" content="Privacy Policy for KênhDesk Desktop v2.1 explaining local-first storage, AES-256-GCM token encryption, official TikTok Display API v2 scopes, and token revocation." />
+  <meta name="description" content="Privacy Policy for KênhDesk Desktop v2.1 explaining local-first storage, callback-only HTTPS OAuth gateway with zero secret logging, AES-256-GCM token encryption, official Display API v2 scopes, and token revocation." />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="stylesheet" href="./assets/styles.css" />
   <script src="./assets/site.js"></script>
@@ -78,8 +78,8 @@
             <span class="inline-sep">/</span>
             <span class="lang-vi">2. Dữ liệu được truy cập qua TikTok Official APIs</span>
           </h2>
-          <p class="lang-en">Only after you explicitly authorize an account via <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong>, KênhDesk queries the official <strong>Display API v2</strong> endpoints for the scopes you enabled:</p>
-          <p class="lang-vi">Chỉ sau khi bạn tự cấp quyền cho từng kênh qua <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong>, KênhDesk mới truy vấn các endpoint <strong>Display API v2</strong> chính thức theo đúng phạm vi quyền bạn đã chọn:</p>
+          <p class="lang-en">Only after you explicitly authorize an account via <strong>TikTok Web Login Kit OAuth 2.0 (HTTPS)</strong>, KênhDesk queries the official <strong>Display API v2</strong> endpoints for the scopes you enabled. During authorization, only the isolated callback path (<code>/api/tiktok/oauth/callback</code>) is reachable over a temporary HTTPS gateway with HTTP traffic inspection and secret/code logging disabled; the KênhDesk dashboard, internal APIs, and SQLite database never become publicly reachable.</p>
+          <p class="lang-vi">Chỉ sau khi bạn tự cấp quyền cho từng kênh qua <strong>TikTok Web Login Kit OAuth 2.0 (HTTPS)</strong>, KênhDesk mới truy vấn các endpoint <strong>Display API v2</strong> chính thức theo đúng phạm vi quyền bạn đã chọn. Trong lúc xác thực, chỉ duy nhất đường dẫn callback cô lập (<code>/api/tiktok/oauth/callback</code>) được mở qua cổng HTTPS tạm thời với chế độ tắt ghi log và tắt kiểm tra lưu lượng (không ghi authorization code, token hay secret); bảng điều khiển, API nội bộ và cơ sở dữ liệu SQLite luôn giữ riêng tư tuyệt đối trên máy cá nhân.</p>
 
           <div class="table-wrap" style="margin-top:14px;">
             <table>

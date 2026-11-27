@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KênhDesk — Desktop Multi-Account TikTok Workspace | Không gian quản lý đa tài khoản TikTok</title>
-  <meta name="description" content="KênhDesk 2.1 is a local Windows desktop web application for personal creators to organize 10–50 authorized TikTok accounts using official TikTok Login Kit OAuth 2.0 (PKCE) and Display API v2." />
+  <meta name="description" content="KênhDesk 2.1 is a local Windows desktop web application for personal creators to organize 10–50 authorized TikTok accounts using official TikTok Web Login Kit OAuth 2.0 (HTTPS callback-only gateway) and Display API v2." />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="stylesheet" href="./assets/styles.css" />
   <script src="./assets/site.js"></script>
@@ -53,7 +53,7 @@
               <span class="inline-sep">·</span>
               <span class="lang-vi">Ứng dụng Desktop cục bộ trên Windows</span>
             </span>
-            <span class="badge badge-neutral">Login Kit OAuth 2.0 PKCE + Display API v2</span>
+            <span class="badge badge-neutral">Web Login Kit OAuth 2.0 (HTTPS) + Display API v2</span>
             <span class="badge badge-neutral">AES-256-GCM Local Encryption</span>
           </div>
 
@@ -64,10 +64,10 @@
 
           <div class="hero-lead">
             <p class="lang-en">
-              <strong>KênhDesk 2.1</strong> runs locally on your Windows PC and connects strictly through official <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong> and <strong>Display API v2</strong> to synchronize authorized account profiles, follower statistics, and public video metrics into your private local SQLite workspace — without collecting passwords, browser cookies, or using unofficial automation.
+              <strong>KênhDesk 2.1</strong> runs locally on your Windows PC (<code>127.0.0.1:3001</code>) and connects strictly through official <strong>TikTok Web Login Kit OAuth 2.0 (HTTPS)</strong> and <strong>Display API v2</strong> via a temporary, callback-only HTTPS OAuth gateway (<code>/api/tiktok/oauth/callback</code> only, with zero traffic/secret logging) to synchronize authorized account profiles, follower statistics, and public video metrics into your private local SQLite workspace — without exposing your dashboard or collecting passwords/cookies.
             </p>
             <p class="lang-vi">
-              <strong>KênhDesk 2.1</strong> vận hành trực tiếp trên máy tính Windows cá nhân và chỉ kết nối thông qua <strong>TikTok Login Kit OAuth 2.0 (Desktop PKCE)</strong> cùng <strong>Display API v2</strong> chính thức để đồng bộ hồ sơ kênh, thống kê follower và chỉ số video công khai vào cơ sở dữ liệu SQLite cục bộ — tuyệt đối không thu thập mật khẩu, không lưu cookie trình duyệt và không tự động hóa trái chính sách.
+              <strong>KênhDesk 2.1</strong> vận hành cục bộ trên máy tính Windows cá nhân (<code>127.0.0.1:3001</code>) và kết nối qua <strong>TikTok Web Login Kit OAuth 2.0 (HTTPS)</strong> cùng <strong>Display API v2</strong> chính thức thông qua cổng OAuth HTTPS cô lập (chỉ mở duy nhất đường dẫn <code>/api/tiktok/oauth/callback</code>, tắt ghi log/kiểm tra lưu lượng) để đồng bộ hồ sơ kênh, thống kê follower và chỉ số video công khai vào SQLite cục bộ — không công khai bảng điều khiển hay thu thập mật khẩu/cookie.
             </p>
           </div>
 
@@ -99,14 +99,14 @@
 
         <div class="grid-3">
           <article class="card">
-            <span class="card-tag">01 · Official OAuth 2.0 PKCE</span>
+            <span class="card-tag">01 · Web OAuth 2.0 (HTTPS)</span>
             <h3>
-              <span class="lang-en">Multi-Account Official Sync</span>
+              <span class="lang-en">Callback-Only HTTPS Authorization</span>
               <span class="inline-sep">/</span>
-              <span class="lang-vi">Đồng bộ đa kênh chính thức</span>
+              <span class="lang-vi">Ủy quyền HTTPS đa kênh cô lập</span>
             </h3>
-            <p class="lang-en">Authorize each creator account individually via TikTok's official OAuth screen using Desktop PKCE (hex SHA-256) and local loopback callback. Supports up to 10 Target Users in Sandbox mode.</p>
-            <p class="lang-vi">Ủy quyền riêng từng tài khoản qua màn hình OAuth chính thức của TikTok theo chuẩn Desktop PKCE (hex SHA-256) và callback cục bộ. Hỗ trợ tối đa 10 Target Users trong Sandbox.</p>
+            <p class="lang-en">Authorize each creator account individually via TikTok's Web Login Kit OAuth 2.0 screen with single-use CSRF state checks and a callback-only HTTPS gateway (zero secret/code logging). Supports up to 10 Target Users in Sandbox.</p>
+            <p class="lang-vi">Ủy quyền riêng từng kênh qua màn hình Web Login Kit OAuth 2.0 của TikTok với kiểm tra state chống CSRF dùng một lần và cổng HTTPS chỉ mở callback (không ghi log mã code/token). Hỗ trợ tối đa 10 Target Users trong Sandbox.</p>
           </article>
 
           <article class="card">
